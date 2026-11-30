@@ -1,0 +1,18 @@
+@import "tailwindcss";
+:root {
+  --brand-gradient: linear-gradient(90deg, #ff6b2b 0%, #ec268f 55%, #7c3aed 100%);
+}
+.brand-gradient-bg {
+  background: var(--brand-gradient);
+}
+.brand-gradient-text {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.logo-box-gradient {
+  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+}
+.signup-btn-gradient {
+  background: linear-gradient(90deg, #ec4899 0%, #db2777 100%);
+}
