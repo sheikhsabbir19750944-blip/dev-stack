@@ -1,14 +1,13 @@
-import React from "react";
 
 const FooterArea = () => {
   return (
     <footer className="bg-white border-t border-gray-100 mt-16">
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-12">
         
-        {/* উপরের অংশ: ৪টি কলাম (ব্র্যান্ড লোগো + ৩টি লিংক কলাম) */}
+     
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-gray-100">
           
-          {/* কলাম ১: লোগো ও সংক্ষিপ্ত বিবরণ */}
+      
           <div>
             <a href="#home" className="flex items-center gap-2.5 mb-4">
               <div className="w-8 h-8 rounded-lg logo-box-gradient flex items-center justify-center text-white font-bold text-xs shadow-sm">
@@ -23,7 +22,7 @@ const FooterArea = () => {
             </p>
           </div>
 
-          {/* কলাম ২: Product */}
+       
           <div>
             <h4 className="text-sm font-bold text-slate-900 mb-4">Product</h4>
             <ul className="space-y-2.5 text-xs text-gray-500">
@@ -34,7 +33,6 @@ const FooterArea = () => {
             </ul>
           </div>
 
-          {/* কলাম ৩: Resources */}
           <div>
             <h4 className="text-sm font-bold text-slate-900 mb-4">Resources</h4>
             <ul className="space-y-2.5 text-xs text-gray-500">
@@ -45,7 +43,6 @@ const FooterArea = () => {
             </ul>
           </div>
 
-          {/* কলাম ৪: Company */}
           <div>
             <h4 className="text-sm font-bold text-slate-900 mb-4">Company</h4>
             <ul className="space-y-2.5 text-xs text-gray-500">
@@ -58,7 +55,7 @@ const FooterArea = () => {
 
         </div>
 
-        {/* নিচের অংশ: কপিরাইট ও সোশ্যাল লিংক */}
+     
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
           <p>© {new Date().getFullYear()} Dev Stack. All rights reserved.</p>
           <div className="flex items-center gap-6">
