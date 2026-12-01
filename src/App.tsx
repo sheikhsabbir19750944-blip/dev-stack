@@ -1,4 +1,5 @@
 import Banner from "./components/Banner";
+import CardSection from "./components/CardSection";
 import Navber from "./components/Navber";
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
     <>
       <Navber />
       <Banner />
+      <CardSection />
     </>
   );
 }
